@@ -30,8 +30,6 @@ class CurlClient implements HttpClient
 
         $result = curl_exec($ch);
 
-        curl_close($ch);
-
         return $result;
     }
 
@@ -51,8 +49,6 @@ class CurlClient implements HttpClient
         ], $headers));
 
         $result = curl_exec($ch);
-
-        curl_close($ch);
 
         return $result;
     }

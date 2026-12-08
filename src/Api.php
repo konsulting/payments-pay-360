@@ -13,7 +13,7 @@ class Api
     protected $isTesting = false;
     protected $httpClient;
 
-    public function __construct($username, $password, $hostedId, $apiId, HttpClient $client = null)
+    public function __construct($username, $password, $hostedId, $apiId, ?HttpClient $client = null)
     {
         $this->username = $username;
         $this->password = $password;
